@@ -36,14 +36,24 @@ Built in the Godot Engine for Meta Quest VR hardware, the simulation includes:
 This VR demo visualizes how invisible particles accumulate in high‑exposure zones — and how quickly they reach hazardous levels.
 
 🎮 DOWNLOAD & PLAY THE VR DEMO (Meta Quest)
-Experience the public health inspection and wrist sensor for yourself! Download the VR demo build (APK) here:
-👉 https://drive.google.com/file/d/1I_vR...
+Experience the public health inspection and wrist sensor for yourself! Download the VR demo builds (APK) directly from the GitHub repository: 
+👉 https://github.com/hkl690/Godot-Air-Pollution-Theater-Fog-Simulation
+
+📦 CHOOSE YOUR BUILD VERSION:
+• AirPollutionTheaterFog.apk (Standard Build): Requires users to log data across all featured fog and hazard areas before they are permitted to upload their sensor readings.
+• Flex_AirPollutionTheaterFog.apk (Flexible/Shortened Build): Designed to combat cybersickness by offering a shorter testing loop. Users can upload their sensor data early, immediately after logging just the baseline environment and at least one fog area.
 
 How to Install:
-Enable Developer Mode in your Quest phone app settings.
-Download the APK file to your computer.
-Connect your Quest to the PC with a USB-C data cable.
-Inside the headset, open your App Library, switch the top-right filter to "Unknown Sources", and launch the demo.
+1. Enable Developer Mode in your Quest phone app settings.
+2. Download your preferred APK file from the GitHub repository to your computer.
+3. Connect your Quest to the PC with a USB-C data cable.
+4. Inside the headset, open your App Library, switch the top-right filter to "Unknown Sources", and launch the demo.
+
+How to Install:
+1. Enable Developer Mode in your Quest phone app settings.
+2. Download your preferred APK file to your computer.
+3. Connect your Quest to the PC with a USB-C data cable.
+4. Inside the headset, open your App Library, switch the top-right filter to "Unknown Sources", and launch the demo.
 
 📢 Spread the message. Hold public venues accountable.
 Workers and guests deserve clean air.
