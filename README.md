@@ -49,12 +49,6 @@ How to Install:
 3. Connect your Quest to the PC with a USB-C data cable.
 4. Inside the headset, open your App Library, switch the top-right filter to "Unknown Sources", and launch the demo.
 
-How to Install:
-1. Enable Developer Mode in your Quest phone app settings.
-2. Download your preferred APK file to your computer.
-3. Connect your Quest to the PC with a USB-C data cable.
-4. Inside the headset, open your App Library, switch the top-right filter to "Unknown Sources", and launch the demo.
-
 📢 Spread the message. Hold public venues accountable.
 Workers and guests deserve clean air.
 Theatrical fog is not harmless.
